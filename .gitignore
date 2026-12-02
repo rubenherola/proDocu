@@ -1,0 +1,10 @@
+# entornos virtuales
+venv/
+.venv/
+env
+
+# cache de pyhton
+__paycache__/
+*pyc
+*.py0
+*pyd

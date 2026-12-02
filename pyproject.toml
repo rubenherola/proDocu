@@ -1,0 +1,5 @@
+[tool.interrogate]
+# Porcentaje mínimo de elementos con docstring; por debajo, el comando falla
+fail-under = 100
+# Muestra una tabla con el resumen por archivo
+verbose = 1
